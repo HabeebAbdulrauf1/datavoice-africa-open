@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive demo · DataVoice Africa</title>
+<link rel="stylesheet" href="/product.css"><script type="module" src="/demo.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="wordmark" href="/">DataVoice <span>Africa</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/#how">How it works</a><a href="/demo" aria-current="page">Interactive demo</a><a href="/workspaces">Stakeholder workspaces</a><a href="/#technology">Technology</a><a href="/#about">About DataVoice</a></nav></div></header>
+<main id="main" tabindex="-1" class="wrap guide-page">
+  <ol id="chapters" class="chapter-steps" aria-label="Demo chapters"></ol>
+  <a class="access-preview" href="#access-title"><span id="preview-result">Access has not been tested</span><span>See conditions ↓</span></a>
+  <div class="guide-layout">
+    <section class="story-card" aria-labelledby="step-title">
+      <p class="eyebrow" id="acting"></p>
+      <h1 id="step-title" tabindex="-1">Meet Amina</h1>
+      <p class="step-copy" id="step-copy"></p>
+      <div id="intro">
+        <p class="quiet">Amina and the initiative are fictional. Every record used by this prototype is generated for the demo.</p>
+        <ul class="questions"><li>Who decides how her information can be used?</li><li>What should her community receive in return?</li><li>What happens if she changes her mind without internet connectivity?</li></ul>
+      </div>
+      <div id="paths" hidden>
+        <fieldset class="path-picker"><legend>Choose how to try the withdrawal</legend>
+          <label><input type="radio" name="path" value="offline" checked> Try withdrawing offline</label>
+          <label><input type="radio" name="path" value="online"> Withdraw online instead</label>
+        </fieldset>
+        <ol id="offline-help" class="offline-help">
+          <li><strong>Open the contributor tab.</strong> Wait until it says it’s ready.</li>
+          <li><strong>Go offline.</strong> Disconnect this device, or in Chrome press <kbd>⌥⌘I</kbd> on Mac or <kbd>Ctrl+Shift+I</kbd> on Windows in the contributor tab. Open <strong>Network</strong> and change “No throttling” to “Offline”.</li>
+          <li><strong>Save your choice.</strong> Select “Withdraw academic permission”. Look for “Delivery: pending”.</li>
+          <li><strong>Reconnect.</strong> Turn your connection back on or choose “No throttling”. Select “Sync saved decision” if needed and check for acknowledgment.</li>
+        </ol>
+        <p id="online-help" hidden>Keep your connection on. Withdraw permission, then select “Sync saved decision” and wait for acknowledgment.</p>
+        <p class="quiet">A saved decision is still local until sent. The custodian may apply it before the reply reaches this device.</p>
+      </div>
+      <p id="deadline" class="notice" hidden></p>
+      <p id="feedback" class="notice" role="status" aria-atomic="true" hidden></p>
+      <div class="step-actions">
+        <button class="primary" id="advance" type="button" disabled>See the research request</button>
+        <a class="primary" id="open-contributor" target="_blank" rel="noopener noreferrer" hidden>Open private screen (new tab)</a>
+        <button class="quiet-button" id="back" type="button" hidden>Review previous step</button>
+      </div>
+    </section>
+    <aside class="access-panel" aria-labelledby="access-title">
+      <p class="eyebrow">Custodian gateway</p>
+      <h2 id="access-title">What governs access?</h2>
+      <div class="access-outcome" id="access-outcome">
+        <span>Latest access result</span>
+        <strong id="result-label" role="status">Access has not been tested</strong>
+        <p id="result-detail"></p>
+      </div>
+      <ol class="conditions" id="conditions" aria-label="Authorization conditions"></ol>
+    </aside>
+  </div>
+</main>
+</body></html>

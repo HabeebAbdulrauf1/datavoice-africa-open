@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contributor decision | DataVoice Africa</title>
+  <link rel="stylesheet" href="/contributor.css">
+  <script type="module" src="/contributor.js"></script>
+</head>
+<body>
+  <main>
+    <header class="brand">DataVoice Africa</header>
+    <label for="language" data-copy="language">Language</label>
+    <select id="language">
+      <option value="en" lang="en">English</option>
+      <option value="pcm" lang="pcm">Nigerian Pidgin (draft)</option>
+    </select>
+    <p id="language-note" data-copy="translation" hidden></p>
+    <h1 data-copy="title">Your decision about academic use</h1>
+    <p data-copy="demo">This DataVoice Africa demo uses fictional records.</p>
+    <div id="participation">
+      <p data-copy="private"></p>
+      <p data-copy="consequences"></p>
+      <details>
+        <summary data-copy="examples">See examples of academic and commercial use</summary>
+        <div class="uses">
+          <section aria-labelledby="academic"><h2 id="academic" data-copy="academic"></h2><p data-copy="academicText"></p></section>
+          <section aria-labelledby="commercial"><h2 id="commercial" data-copy="commercial"></h2><p data-copy="commercialText"></p></section>
+        </div>
+        <p lang="pcm">You fit say make dem stop to give out your record for academic research. E go take effect when the custodian receive your decision. E no fit bring back record wey dem don already collect.</p>
+        <p data-copy="translation"></p>
+      </details>
+      <div class="actions">
+        <button id="withdraw" type="button" data-copy="withdraw" disabled>Withdraw academic permission</button>
+        <button id="sync" type="button" data-copy="sync" disabled>Sync saved decision</button>
+      </div>
+      <ul id="decision-status" aria-label="Decision status">
+        <li id="saved"></li><li id="delivery"></li><li id="receipt"></li>
+      </ul>
+    </div>
+    <p id="setup" role="status" tabindex="-1">Opening demo…</p>
+    <p id="status" role="status" aria-atomic="true"></p>
+    <button id="close" type="button" data-copy="close" disabled>Finish and clear this device</button>
+    <p id="return" hidden><a href="/" data-copy="return">Return to DataVoice Africa</a></p>
+  </main>
+</body>
+</html>

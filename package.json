@@ -1,0 +1,24 @@
+{
+  "name": "datavoice-africa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test web",
+    "test:browser": "node --test test/*.browser.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "eslint": "10.16.0",
+    "playwright": "1.65.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try an idea · DataVoice Africa</title>
+<link rel="stylesheet" href="/product.css"><script type="module" src="/try.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="wordmark" href="/">DataVoice <span>Africa</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/#how">How it works</a><a href="/#try" aria-current="page">Try it</a><a href="/workspaces">Role workspaces</a></nav></div></header>
+<main id="main" tabindex="-1" class="wrap guide-page">
+  <nav aria-label="Short demonstrations"><ul class="case-choices"><li><a href="/try?case=community" data-case="community">Community decision</a></li><li><a href="/try?case=benefit" data-case="benefit">Broken promises</a></li><li><a href="/try?case=offline" data-case="offline">Offline choice</a></li></ul></nav>
+  <div class="guide-layout">
+    <section class="story-card" aria-labelledby="case-title">
+      <p class="eyebrow">Fictional case · Synthetic data</p>
+      <h1 id="case-title" tabindex="-1">Try a decision</h1>
+      <p class="step-copy" id="case-description"></p>
+      <p class="quiet" id="case-setup"></p>
+      <p id="action-context"></p>
+      <fieldset id="offline-options" class="path-picker" hidden>
+        <legend>Choose how to send the decision</legend>
+        <label><input type="radio" name="connection" value="offline" checked> Try with a real disconnection</label>
+        <label><input type="radio" name="connection" value="online"> Stay connected</label>
+      </fieldset>
+      <div id="connection-help" hidden>
+        <ol class="offline-help" id="disconnect-help">
+          <li><strong>Open the private tab below.</strong> Wait for it to say it is ready.</li>
+          <li><strong>Disconnect.</strong> Turn off Wi-Fi and mobile data, or use Chrome Developer Tools → Network → Offline in the private tab.</li>
+          <li><strong>Save the decision.</strong> Select “Withdraw academic permission” and confirm it is pending.</li>
+          <li><strong>Reconnect and send.</strong> Turn internet back on or select “No throttling”. Sync the decision and look for acknowledgment.</li>
+        </ol>
+        <p id="send-online" hidden>In the private tab, select “Withdraw academic permission”, then “Sync saved decision”. Wait for acknowledgment.</p>
+        <p class="quiet">The server may apply the decision before its receipt reaches your browser. This page only checks whether the university’s access still works.</p>
+      </div>
+      <p id="short-feedback" class="notice" role="status" hidden></p>
+      <div class="step-actions">
+        <button class="primary" id="short-start" type="button" disabled>Set up this case</button>
+        <button class="primary" id="short-action" type="button" hidden></button>
+        <button class="quiet-button" id="short-secondary" type="button" hidden>Refuse this request</button>
+        <a class="primary" id="short-private" target="_blank" rel="noopener noreferrer" hidden>Open the private tab</a>
+        <a id="short-reset" href="/try" hidden>Start this case again</a>
+      </div>
+    </section>
+    <aside class="access-panel" aria-labelledby="short-result-title">
+      <h2 id="short-result-title">Can the university get the data?</h2>
+      <div class="access-outcome" id="short-result">
+        <span>Latest server result</span><strong id="short-label" role="status" tabindex="-1" aria-describedby="short-detail">Access has not been tested</strong><p id="short-detail"></p>
+      </div>
+      <p id="previous-result" class="quiet" hidden></p>
+      <details class="short-evidence"><summary>What did the server check?</summary><ol class="conditions" id="short-conditions"></ol><p id="short-http" class="quiet"></p></details>
+    </aside>
+  </div>
+  <p><a href="/#try">Back to all three demos</a> · <a href="/demo">Explore the full walkthrough</a></p>
+</main>
+</body>
+</html>

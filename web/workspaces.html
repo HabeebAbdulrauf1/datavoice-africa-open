@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stakeholder workspaces · DataVoice Africa</title>
+<link rel="stylesheet" href="/product.css"><script type="module" src="/workspaces.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="wordmark" href="/">DataVoice <span>Africa</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/#how">How it works</a><a href="/demo">Interactive demo</a><a href="/workspaces" aria-current="page">Stakeholder workspaces</a><a href="/#technology">Technology</a><a href="/#about">About DataVoice</a></nav></div></header>
+<main class="wrap workspace-page" id="main" tabindex="-1">
+  <p class="eyebrow">Synthetic demo workspaces</p>
+  <h1 id="role-title" tabindex="-1">Stakeholder workspaces</h1>
+  <p class="lede" id="role-summary">Explore how each role carries out its responsibility in one demo session.</p>
+  <nav class="role-nav" aria-label="Stakeholder roles">
+    <a href="?role=researcher" data-role="researcher">AI developer</a>
+    <a href="?role=community" data-role="community">Community representative</a>
+    <a href="?role=custodian" data-role="custodian">Data custodian</a>
+    <a href="?role=contributor" data-role="contributor">Contributor</a>
+  </nav>
+  <div class="workspace-layout">
+    <div><section class="work-card" id="request-card" aria-labelledby="request-title">
+      <p class="eyebrow">Current request</p>
+      <h2 id="request-title">Academic use for a mental health support tool</h2>
+      <p id="request-status"></p>
+      <p id="workspace-feedback" role="status"></p>
+      <div class="step-actions" id="workspace-actions"></div>
+    </section>
+    <section class="work-card" aria-labelledby="history-title">
+      <h3 id="history-title">Decision history</h3>
+      <p class="quiet" id="history-empty">No actions recorded in this session.</p>
+      <ol class="history-list" id="workspace-history" reversed></ol>
+    </section></div>
+    <aside class="access-panel">
+      <h2>Access conditions</h2><div class="access-outcome"><strong id="workspace-outcome" role="status">Access has not been tested</strong></div>
+      <ol class="conditions" id="workspace-conditions"></ol>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer"><div class="wrap"><a href="/demo">Follow the guided demo</a><a href="/governance">Advanced governance console</a></div></footer>
+</body>
+</html>

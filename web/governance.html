@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Negotiated access | DataVoice Africa</title>
+  <link rel="stylesheet" href="/identity.css">
+  <script type="module" src="/governance.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="brand" href="/">DataVoice<span> Africa</span></a></div></header>
+<main id="main" tabindex="-1" class="wrap walk">
+  <h1>Negotiate and renew data access</h1>
+  <p>Follow one fictional request from negotiation to renewal, then see what changes when a contributor withdraws permission offline. The gateway decides each access request.</p>
+  <button type="button" id="start">Start isolated demo</button>
+  <p id="outcome" class="result" role="status" aria-atomic="true"></p>
+  <section id="controls" hidden>
+    <section class="guide" aria-labelledby="guide-title">
+      <strong id="guide-title">Walkthrough</strong>
+      <p id="instruction" role="status" aria-atomic="true"></p>
+      <details>
+        <summary>See the full sequence</summary>
+        <ol>
+          <li>Submit, counterpropose, accept and approve the academic request.</li>
+          <li>Attest consultation and record independent clearance. Submit and verify the findings plan before issuing a passport.</li>
+          <li>Retrieve the record. Wait until the briefing deadline is due, then request renewal and try to issue the passport. The decision history explains why the server withheld it.</li>
+          <li>Submit and verify the briefing receipt. Renew and retrieve again.</li>
+          <li>Prepare the contributor handoff and open its link. In the contributor tab, wait for the ready message. Turn off this device’s internet connection, then withdraw permission. When the screen says the decision is saved and pending, turn your connection back on. If needed, select <strong>Sync saved decision</strong>. Wait for acknowledgment, then return here and select <strong>Retrieve using current passport</strong>.</li>
+        </ol>
+      </details>
+    </section>
+    <div class="role-grid">
+    <fieldset>
+      <legend>AI developer</legend>
+      <button type="button" data-action="submit">Submit academic request</button>
+      <button type="button" data-action="accept">Accept proposed terms</button>
+      <button type="button" data-action="plan">Submit findings plan</button>
+      <button type="button" data-action="briefing">Submit briefing receipt</button>
+      <button type="button" data-action="renew">Request renewal</button>
+      <button type="button" data-action="retrieve">Retrieve using current passport</button>
+    </fieldset>
+    <fieldset>
+      <legend>Community representative</legend>
+      <label for="deadline">Briefing deadline (seconds from counterproposal)</label>
+      <input id="deadline" type="number" min="1" max="1800" value="15">
+      <button type="button" data-action="counter">Counterpropose deadline</button>
+      <button type="button" data-action="approve">Approve agreed terms</button>
+      <button type="button" data-action="reject">Reject covered use</button>
+      <button type="button" data-action="consult">Attest both consultation channels</button>
+      <button type="button" data-action="verifyPlan">Verify findings plan</button>
+      <button type="button" data-action="verifyBriefing">Verify briefing receipt</button>
+      <button type="button" data-action="rejectBriefing">Reject briefing receipt</button>
+    </fieldset>
+    <fieldset>
+      <legend>Data custodian</legend>
+      <button type="button" data-action="clear">Record independent clearance</button>
+      <button type="button" data-action="issue">Issue or renew passport</button>
+      <button type="button" data-action="revoke">Revoke current passport</button>
+    </fieldset>
+    <fieldset>
+      <legend>Contributor</legend>
+      <p>Use the custodian’s handoff to open a private contributor screen. Give the contributor control of the device and space to decide.</p>
+      <button type="button" data-action="handoff">Prepare contributor handoff</button>
+      <p><a id="contributor" target="_blank" rel="noopener noreferrer" hidden>Open contributor decision in a new tab</a></p>
+    </fieldset>
+    </div>
+    <h2>Request and obligations</h2>
+    <p id="benefit-deadline" hidden></p>
+    <div id="request"></div>
+    <h2>Decision history</h2>
+    <ol id="history"></ol>
+  </section>
+</main>
+</body>
+</html>
